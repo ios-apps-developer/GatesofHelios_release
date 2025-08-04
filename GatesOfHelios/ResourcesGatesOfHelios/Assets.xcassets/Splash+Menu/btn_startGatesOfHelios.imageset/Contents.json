@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "btn_startGatesOfHelios.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

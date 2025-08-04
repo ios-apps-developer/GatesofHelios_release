@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "skins_textGatesOfHelios.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
